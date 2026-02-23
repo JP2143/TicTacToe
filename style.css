@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100Vh;
+    background-color: #f1d18a;
+}
+
+#main {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+
+.playground {
+    width: 100%;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(3,100px);
+    grid-template-rows: repeat(3,100px);
+    gap: 10px;
+}
+
+.field {
+    background-color: #73b1c1;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+}
+
+.field:hover {
+    transform: scale(1.05);
+}
+
+#button {
+    font-size: 70px;
+    margin: 20px;
+}
+
+#button:hover {
+    transform: scale(1.05);
+}
+
+.gewinnerfeld {
+    background-color: #539aa7;
+    height: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+}
